@@ -1,2 +1,2 @@
-# SS2GO
+# SGCAGO
 protein function prediction
